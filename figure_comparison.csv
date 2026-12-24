@@ -1,0 +1,11 @@
+panel,bar,file_column,feature,published_from,published_to,file_value,within,n_file_values,n_reproduced
+Fig. 5d,Weak area,Group1,bar end (mean),104.1,105.3,105.22,yes,160,160
+Fig. 5d,Weak area,Group1,lower error-bar cap (mean - SD),92.3,93.8,93.06,yes,160,160
+Fig. 5d,Weak area,Group1,upper error-bar cap (mean + SD),116.9,118.1,117.39,yes,160,160
+Fig. 5d,Weak area,Group1,leftmost dot (minimum),69.9,71.2,70.30,yes,160,160
+Fig. 5d,Weak area,Group1,rightmost dot (maximum),134.9,136.2,135.60,yes,160,160
+Fig. 5d,Strong area,Group2,bar end (mean),79.5,81.0,80.96,yes,160,160
+Fig. 5d,Strong area,Group2,lower error-bar cap (mean - SD),72.2,73.7,72.79,yes,160,160
+Fig. 5d,Strong area,Group2,upper error-bar cap (mean + SD),88.7,89.7,89.14,yes,160,160
+Fig. 5d,Strong area,Group2,leftmost dot (minimum),60.4,61.6,60.70,yes,160,160
+Fig. 5d,Strong area,Group2,rightmost dot (maximum),101.5,102.8,102.30,yes,160,160
