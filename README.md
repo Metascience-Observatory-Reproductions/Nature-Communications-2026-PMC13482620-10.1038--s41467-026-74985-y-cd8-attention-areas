@@ -222,6 +222,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and difference for every cell |
 | `checks.py` | the supporting observations |
 | `make_overlays.py` | measures the published Fig. 5d, writes `figure_comparison.csv` and the replot |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv` | the ten measured positions and the file's values |
 | `overlays/figure_5d_replot.png` | Fig. 5d replotted from the source data, with the measured positions |
 | `requirements.txt` | Python packages |
@@ -233,7 +234,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs sources/10.1038--s41467-026-74985-y.pdf (article PDF, PMC13482620)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
